@@ -1,0 +1,457 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Browse and filter fictional vinyl albums."
+    />
+    <title>The record bin | SIDE B Records</title>
+    <link rel="stylesheet" href="css/style.css" />
+    <script src="js/main.js" defer></script>
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to content</a>
+    <div class="topline">
+      <span>INDEPENDENT BY NATURE.</span><span>GOOD MUSIC. NO SKIPS.</span
+      ><span>VANCOUVER, BC · EST. 2026</span>
+    </div>
+    <header class="header">
+      <a class="logo" href="index.html" aria-label="Side B Records home"
+        >SIDE B<span>.</span><small>RECORDS</small></a
+      ><button
+        class="menu-toggle"
+        aria-label="Toggle menu"
+        aria-expanded="false"
+      >
+        Menu <span>+</span>
+      </button>
+      <nav class="nav" aria-label="Main navigation">
+        <a href="index.html">Home</a
+        ><a href="shop.html" aria-current="page">Shop</a
+        ><a href="about.html">Our story</a><a href="contact.html">Contact</a>
+      </nav>
+      <button class="bag-button" type="button" aria-label="Open shopping bag">
+        Bag <span class="bag-count">0</span>
+      </button>
+    </header>
+    <main id="main">
+      <section class="page-intro">
+        <span class="eyebrow">01 / SHOP THE COLLECTION</span>
+        <h1>The record bin<span>.</span></h1>
+        <p>
+          Find your next favorite. From mellow jazz to late-night electronics.
+        </p>
+      </section>
+      <section class="section shop-section">
+        <div class="shop-controls">
+          <label class="search-label" for="search"
+            >Search records<input
+              id="search"
+              type="search"
+              placeholder="Album, artist, genre…"
+          /></label>
+          <div class="filters" role="group" aria-label="Filter by genre">
+            <button
+              type="button"
+              class="filter active"
+              data-filter="All"
+              aria-pressed="true"
+            >
+              All</button
+            ><button
+              type="button"
+              class="filter"
+              data-filter="Jazz"
+              aria-pressed="false"
+            >
+              Jazz</button
+            ><button
+              type="button"
+              class="filter"
+              data-filter="Indie"
+              aria-pressed="false"
+            >
+              Indie</button
+            ><button
+              type="button"
+              class="filter"
+              data-filter="Electronic"
+              aria-pressed="false"
+            >
+              Electronic</button
+            ><button
+              type="button"
+              class="filter"
+              data-filter="Rock"
+              aria-pressed="false"
+            >
+              Rock</button
+            ><button
+              type="button"
+              class="filter"
+              data-filter="Soul"
+              aria-pressed="false"
+            >
+              Soul
+            </button>
+          </div>
+          <label class="sort-label" for="sort"
+            >Sort by<select id="sort">
+              <option value="featured">Featured</option>
+              <option value="low">Price: low to high</option>
+              <option value="high">Price: high to low</option>
+              <option value="name">Album: A–Z</option>
+            </select></label
+          >
+        </div>
+        <p id="results-count" class="results-count" aria-live="polite">
+          8 records
+        </p>
+        <div class="products" id="catalog">
+          <article
+            class="product"
+            data-genre="Jazz"
+            data-name="After Hours The Midnight Lines Jazz"
+            data-price="32"
+          >
+            <div class="cover-wrap">
+              <img
+                src="assets/after-hours.svg"
+                alt="Illustrated cover for After Hours"
+                width="500"
+                height="500"
+              /><span class="genre-tag">Jazz</span>
+            </div>
+            <div class="product-info">
+              <div>
+                <h3>After Hours</h3>
+                <p>The Midnight Lines</p>
+              </div>
+              <strong>$32.00</strong>
+            </div>
+            <div class="product-actions">
+              <button
+                class="add-button"
+                data-id="after-hours"
+                data-title="After Hours"
+                data-price="32"
+                type="button"
+              >
+                Add to bag <span>+</span></button
+              ><button
+                class="preview-button"
+                data-audio="assets/after-hours.wav"
+                data-title="After Hours"
+                type="button"
+                aria-label="Preview After Hours"
+              >
+                ▶
+              </button>
+            </div>
+          </article>
+          <article
+            class="product"
+            data-genre="Indie"
+            data-name="Soft Focus June &amp; the Waves Indie"
+            data-price="29"
+          >
+            <div class="cover-wrap">
+              <img
+                src="assets/soft-focus.svg"
+                alt="Illustrated cover for Soft Focus"
+                width="500"
+                height="500"
+              /><span class="genre-tag">Indie</span>
+            </div>
+            <div class="product-info">
+              <div>
+                <h3>Soft Focus</h3>
+                <p>June &amp; the Waves</p>
+              </div>
+              <strong>$29.00</strong>
+            </div>
+            <div class="product-actions">
+              <button
+                class="add-button"
+                data-id="soft-focus"
+                data-title="Soft Focus"
+                data-price="29"
+                type="button"
+              >
+                Add to bag <span>+</span></button
+              ><button
+                class="preview-button"
+                data-audio="assets/soft-focus.wav"
+                data-title="Soft Focus"
+                type="button"
+                aria-label="Preview Soft Focus"
+              >
+                ▶
+              </button>
+            </div>
+          </article>
+          <article
+            class="product"
+            data-genre="Electronic"
+            data-name="Frequency Static Theory Electronic"
+            data-price="36"
+          >
+            <div class="cover-wrap">
+              <img
+                src="assets/frequency.svg"
+                alt="Illustrated cover for Frequency"
+                width="500"
+                height="500"
+              /><span class="genre-tag">Electronic</span>
+            </div>
+            <div class="product-info">
+              <div>
+                <h3>Frequency</h3>
+                <p>Static Theory</p>
+              </div>
+              <strong>$36.00</strong>
+            </div>
+            <div class="product-actions">
+              <button
+                class="add-button"
+                data-id="frequency"
+                data-title="Frequency"
+                data-price="36"
+                type="button"
+              >
+                Add to bag <span>+</span></button
+              ><button
+                class="preview-button"
+                data-audio="assets/frequency.wav"
+                data-title="Frequency"
+                type="button"
+                aria-label="Preview Frequency"
+              >
+                ▶
+              </button>
+            </div>
+          </article>
+          <article
+            class="product"
+            data-genre="Jazz"
+            data-name="The Blue Room Miles Away Quartet Jazz"
+            data-price="34"
+          >
+            <div class="cover-wrap">
+              <img
+                src="assets/blue-room.svg"
+                alt="Illustrated cover for The Blue Room"
+                width="500"
+                height="500"
+              /><span class="genre-tag">Jazz</span>
+            </div>
+            <div class="product-info">
+              <div>
+                <h3>The Blue Room</h3>
+                <p>Miles Away Quartet</p>
+              </div>
+              <strong>$34.00</strong>
+            </div>
+            <div class="product-actions">
+              <button
+                class="add-button"
+                data-id="blue-room"
+                data-title="The Blue Room"
+                data-price="34"
+                type="button"
+              >
+                Add to bag <span>+</span>
+              </button>
+            </div>
+          </article>
+          <article
+            class="product"
+            data-genre="Rock"
+            data-name="Desert Radio The Dust Trails Rock"
+            data-price="31"
+          >
+            <div class="cover-wrap">
+              <img
+                src="assets/desert-radio.svg"
+                alt="Illustrated cover for Desert Radio"
+                width="500"
+                height="500"
+              /><span class="genre-tag">Rock</span>
+            </div>
+            <div class="product-info">
+              <div>
+                <h3>Desert Radio</h3>
+                <p>The Dust Trails</p>
+              </div>
+              <strong>$31.00</strong>
+            </div>
+            <div class="product-actions">
+              <button
+                class="add-button"
+                data-id="desert-radio"
+                data-title="Desert Radio"
+                data-price="31"
+                type="button"
+              >
+                Add to bag <span>+</span>
+              </button>
+            </div>
+          </article>
+          <article
+            class="product"
+            data-genre="Soul"
+            data-name="Slow Motion Nora Fields Soul"
+            data-price="30"
+          >
+            <div class="cover-wrap">
+              <img
+                src="assets/slow-motion.svg"
+                alt="Illustrated cover for Slow Motion"
+                width="500"
+                height="500"
+              /><span class="genre-tag">Soul</span>
+            </div>
+            <div class="product-info">
+              <div>
+                <h3>Slow Motion</h3>
+                <p>Nora Fields</p>
+              </div>
+              <strong>$30.00</strong>
+            </div>
+            <div class="product-actions">
+              <button
+                class="add-button"
+                data-id="slow-motion"
+                data-title="Slow Motion"
+                data-price="30"
+                type="button"
+              >
+                Add to bag <span>+</span>
+              </button>
+            </div>
+          </article>
+          <article
+            class="product"
+            data-genre="Electronic"
+            data-name="Night Drive Neon District Electronic"
+            data-price="35"
+          >
+            <div class="cover-wrap">
+              <img
+                src="assets/night-drive.svg"
+                alt="Illustrated cover for Night Drive"
+                width="500"
+                height="500"
+              /><span class="genre-tag">Electronic</span>
+            </div>
+            <div class="product-info">
+              <div>
+                <h3>Night Drive</h3>
+                <p>Neon District</p>
+              </div>
+              <strong>$35.00</strong>
+            </div>
+            <div class="product-actions">
+              <button
+                class="add-button"
+                data-id="night-drive"
+                data-title="Night Drive"
+                data-price="35"
+                type="button"
+              >
+                Add to bag <span>+</span>
+              </button>
+            </div>
+          </article>
+          <article
+            class="product"
+            data-genre="Indie"
+            data-name="Somewhere Else Paper Satellites Indie"
+            data-price="28"
+          >
+            <div class="cover-wrap">
+              <img
+                src="assets/somewhere.svg"
+                alt="Illustrated cover for Somewhere Else"
+                width="500"
+                height="500"
+              /><span class="genre-tag">Indie</span>
+            </div>
+            <div class="product-info">
+              <div>
+                <h3>Somewhere Else</h3>
+                <p>Paper Satellites</p>
+              </div>
+              <strong>$28.00</strong>
+            </div>
+            <div class="product-actions">
+              <button
+                class="add-button"
+                data-id="somewhere"
+                data-title="Somewhere Else"
+                data-price="28"
+                type="button"
+              >
+                Add to bag <span>+</span>
+              </button>
+            </div>
+          </article>
+        </div>
+        <p id="empty-state" hidden>
+          No records match your search. Try another artist or genre.
+        </p>
+        <section class="player" aria-label="Listening station">
+          <div class="player-icon">♫</div>
+          <div class="player-label">
+            <span class="eyebrow">THE LISTENING STATION</span
+            ><strong id="track-name">Pick a record to preview</strong>
+          </div>
+          <audio
+            id="audio-player"
+            controls
+            preload="none"
+            aria-label="Original sample audio player"
+          ></audio>
+        </section>
+      </section>
+    </main>
+    <footer class="footer">
+      <div>
+        <a class="logo footer-logo" href="index.html"
+          >SIDE B<span>.</span><small>RECORDS</small></a
+        >
+        <p>For the love of listening.</p>
+      </div>
+      <div>
+        <span class="eyebrow">EXPLORE</span
+        ><a href="shop.html">The record bin</a><a href="about.html">Our story</a
+        ><a href="contact.html">Get in touch</a>
+      </div>
+      <div>
+        <span class="eyebrow">FIND YOUR FREQUENCY</span>
+        <p>Vancouver, British Columbia<br />Independent. Always.</p>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 Side B Records · Fictional student project</span
+        ><span>Made for the record.</span>
+      </div>
+    </footer>
+    <dialog class="bag-dialog" aria-labelledby="bag-title">
+      <div class="bag-head">
+        <h2 id="bag-title">Your bag.</h2>
+        <button class="close-bag" aria-label="Close shopping bag">×</button>
+      </div>
+      <div id="bag-items"></div>
+      <div class="bag-total">
+        <span>Subtotal (CAD)</span><strong id="bag-total">$0.00</strong>
+      </div>
+      <p class="small">Demo store only. No payments or orders are processed.</p>
+      <button class="button close-bag-bottom">
+        Keep digging <span>↗</span>
+      </button>
+    </dialog>
+    <div class="toast" role="status" aria-live="polite"></div>
+  </body>
+</html>

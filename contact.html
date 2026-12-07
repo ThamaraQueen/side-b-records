@@ -1,0 +1,158 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Contact form for the fictional Side B Records store."
+    />
+    <title>Get in touch | SIDE B Records</title>
+    <link rel="stylesheet" href="css/style.css" />
+    <script src="js/main.js" defer></script>
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to content</a>
+    <div class="topline">
+      <span>INDEPENDENT BY NATURE.</span><span>GOOD MUSIC. NO SKIPS.</span
+      ><span>VANCOUVER, BC · EST. 2026</span>
+    </div>
+    <header class="header">
+      <a class="logo" href="index.html" aria-label="Side B Records home"
+        >SIDE B<span>.</span><small>RECORDS</small></a
+      ><button
+        class="menu-toggle"
+        aria-label="Toggle menu"
+        aria-expanded="false"
+      >
+        Menu <span>+</span>
+      </button>
+      <nav class="nav" aria-label="Main navigation">
+        <a href="index.html">Home</a><a href="shop.html">Shop</a
+        ><a href="about.html">Our story</a
+        ><a href="contact.html" aria-current="page">Contact</a>
+      </nav>
+      <button class="bag-button" type="button" aria-label="Open shopping bag">
+        Bag <span class="bag-count">0</span>
+      </button>
+    </header>
+    <main id="main">
+      <section class="page-intro">
+        <span class="eyebrow">03 / SAY HELLO</span>
+        <h1>Drop us a line<span>.</span></h1>
+        <p>
+          Looking for a particular sound? Have a question about a record? We're
+          all ears.
+        </p>
+      </section>
+      <section class="contact-layout section">
+        <div class="contact-note">
+          <span class="eyebrow">LET'S TALK MUSIC</span>
+          <h2>We're on the<br />same <em>frequency.</em></h2>
+          <p>
+            Tell us what you're listening to, what you're searching for, or just
+            say hello.
+          </p>
+          <div class="contact-detail">
+            <strong>Based in</strong>
+            <p>Vancouver, British Columbia, Canada</p>
+          </div>
+          <div class="contact-detail">
+            <strong>Good to know</strong>
+            <p>
+              This is a fictional store for a web development course. The form
+              is a local demonstration.
+            </p>
+          </div>
+        </div>
+        <form id="contact-form" class="contact-form">
+          <h2>Send a message.</h2>
+          <div class="form-row">
+            <label for="first-name"
+              >First name *<input
+                id="first-name"
+                name="firstName"
+                autocomplete="given-name"
+                required /></label
+            ><label for="last-name"
+              >Last name *<input
+                id="last-name"
+                name="lastName"
+                autocomplete="family-name"
+                required
+            /></label>
+          </div>
+          <label for="email"
+            >Email *<input
+              id="email"
+              name="email"
+              type="email"
+              autocomplete="email"
+              required /></label
+          ><label for="topic"
+            >What's on your mind? *<select id="topic" name="topic" required>
+              <option value="">Select a topic</option>
+              <option>Record request</option>
+              <option>Product question</option>
+              <option>Music recommendation</option>
+              <option>Something else</option>
+            </select></label
+          ><label for="message"
+            >Your message *<textarea
+              id="message"
+              name="message"
+              rows="5"
+              minlength="10"
+              maxlength="500"
+              required
+              placeholder="Tell us a little more…"
+            ></textarea></label
+          ><span class="char-count" id="char-count">0 / 500 characters</span
+          ><label class="check-label"
+            ><input type="checkbox" name="consent" required /> I understand this
+            is a demo and my message will not be sent.</label
+          ><button class="button" type="submit">
+            Submit message <span>↗</span>
+          </button>
+          <p id="form-status" role="status" aria-live="polite" hidden></p>
+        </form>
+      </section>
+    </main>
+    <footer class="footer">
+      <div>
+        <a class="logo footer-logo" href="index.html"
+          >SIDE B<span>.</span><small>RECORDS</small></a
+        >
+        <p>For the love of listening.</p>
+      </div>
+      <div>
+        <span class="eyebrow">EXPLORE</span
+        ><a href="shop.html">The record bin</a><a href="about.html">Our story</a
+        ><a href="contact.html">Get in touch</a>
+      </div>
+      <div>
+        <span class="eyebrow">FIND YOUR FREQUENCY</span>
+        <p>Vancouver, British Columbia<br />Independent. Always.</p>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 Side B Records · Fictional student project</span
+        ><span>Made for the record.</span>
+      </div>
+    </footer>
+    <dialog class="bag-dialog" aria-labelledby="bag-title">
+      <div class="bag-head">
+        <h2 id="bag-title">Your bag.</h2>
+        <button class="close-bag" aria-label="Close shopping bag">×</button>
+      </div>
+      <div id="bag-items"></div>
+      <div class="bag-total">
+        <span>Subtotal (CAD)</span><strong id="bag-total">$0.00</strong>
+      </div>
+      <p class="small">Demo store only. No payments or orders are processed.</p>
+      <button class="button close-bag-bottom">
+        Keep digging <span>↗</span>
+      </button>
+    </dialog>
+    <div class="toast" role="status" aria-live="polite"></div>
+  </body>
+</html>
