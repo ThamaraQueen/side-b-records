@@ -204,7 +204,7 @@ button:focus-visible, a:focus-visible, input:focus-visible, select:focus-visible
   position: relative;
   background: #e2ddce;
   border: 1px solid var(--ink);
-  aspect-ratio: 1/1;
+  /*aspect-ratio: 1/1;*/
   overflow: hidden;
   display: grid;
   place-items: center;
